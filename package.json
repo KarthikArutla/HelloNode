@@ -1,0 +1,27 @@
+{
+  "name": "hellonode",
+  "version": "1.0.0",
+  "description": "My First Node.js Project for Mission 70 LPA",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KarthikArutla/HelloNode.git"
+  },
+  "keywords": [
+    "node.js",
+    "learning"
+  ],
+  "author": "Karthik Arutla",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KarthikArutla/HelloNode/issues"
+  },
+  "homepage": "https://github.com/KarthikArutla/HelloNode#readme",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
